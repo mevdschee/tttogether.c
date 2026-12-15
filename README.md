@@ -11,6 +11,8 @@ The large board in the middle is yours, the two small boards are your neighbours
 in the ring: the left one sends you garbage, the right one receives yours. With two
 players the opponent is shown on both sides.
 
+Play it against bots in your browser: https://mevdschee.github.io/cgamesjs/#tttogether?--bots%202
+
 ## Build
 
     make
